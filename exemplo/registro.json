@@ -1,0 +1,33 @@
+{
+  "date": "2026-12-18T00:00:00Z",
+  "entries": [
+    {
+      "sol": 1,
+      "temp_min_c": -82,
+      "temp_max_c": -21,
+      "pressure_pa": 605,
+      "wind_ms": 8
+    },
+    {
+      "sol": 2,
+      "temp_min_c": -78,
+      "temp_max_c": -18,
+      "pressure_pa": 610,
+      "wind_ms": 12
+    },
+    {
+      "sol": 3,
+      "temp_min_c": -75,
+      "temp_max_c": -14,
+      "pressure_pa": 618,
+      "wind_ms": 22
+    },
+    {
+      "sol": 4,
+      "temp_min_c": -80,
+      "temp_max_c": -19,
+      "pressure_pa": 612,
+      "wind_ms": 6
+    }
+  ]
+}
